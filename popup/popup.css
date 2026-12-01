@@ -1,0 +1,176 @@
+:root {
+  color-scheme: light dark;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+body {
+  width: 420px;
+  max-height: 580px;
+  margin: 0;
+  color: #172033;
+  background: #f7f8fb;
+}
+
+.toolbar {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid #e4e7ef;
+  backdrop-filter: blur(10px);
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 16px;
+}
+
+p {
+  margin: 0;
+  color: #6c7485;
+  font-size: 12px;
+}
+
+button {
+  border: 1px solid #cfd5e3;
+  border-radius: 8px;
+  padding: 6px 10px;
+  color: #172033;
+  background: #ffffff;
+  cursor: pointer;
+}
+
+button:hover {
+  border-color: #8da2d6;
+  background: #f0f4ff;
+}
+
+button:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+main {
+  padding: 12px;
+}
+
+.empty {
+  display: grid;
+  gap: 6px;
+  padding: 28px 18px;
+  color: #6c7485;
+  text-align: center;
+  border: 1px dashed #cfd5e3;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.empty strong {
+  color: #172033;
+}
+
+.image-list {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.image-item {
+  display: grid;
+  grid-template-columns: 72px minmax(0, 1fr) auto;
+  gap: 10px;
+  align-items: center;
+  padding: 10px;
+  border: 1px solid #e4e7ef;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.thumb {
+  width: 72px;
+  height: 56px;
+  object-fit: contain;
+  border-radius: 8px;
+  background: #eef1f7;
+}
+
+.meta {
+  min-width: 0;
+}
+
+.title,
+.details,
+.url {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.title {
+  margin-bottom: 4px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.details {
+  margin-bottom: 4px;
+  color: #6c7485;
+  font-size: 12px;
+}
+
+.url {
+  color: #8791a5;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 11px;
+}
+
+.actions {
+  display: grid;
+  gap: 6px;
+}
+
+.actions button {
+  min-width: 54px;
+}
+
+@media (prefers-color-scheme: dark) {
+  body {
+    color: #eef2ff;
+    background: #111827;
+  }
+
+  .toolbar,
+  .empty,
+  .image-item,
+  button {
+    color: #eef2ff;
+    background: #1f2937;
+    border-color: #374151;
+  }
+
+  p,
+  .details,
+  .url {
+    color: #aab3c5;
+  }
+
+  .empty strong {
+    color: #eef2ff;
+  }
+
+  button:hover {
+    border-color: #7189d9;
+    background: #263653;
+  }
+
+  .thumb {
+    background: #111827;
+  }
+}

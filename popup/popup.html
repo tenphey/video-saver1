@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Video Saver</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <header class="toolbar">
+      <div>
+        <h1>页面图片</h1>
+        <p id="status">正在扫描当前标签页…</p>
+      </div>
+      <button id="refresh" type="button">刷新</button>
+    </header>
+
+    <main>
+      <section id="empty" class="empty" hidden>
+        <strong>没有发现图片</strong>
+        <span>试着滚动页面或播放内容后再刷新。</span>
+      </section>
+      <ul id="image-list" class="image-list"></ul>
+    </main>
+
+    <template id="image-item-template">
+      <li class="image-item">
+        <img class="thumb" alt="">
+        <div class="meta">
+          <div class="title"></div>
+          <div class="details"></div>
+          <div class="url"></div>
+        </div>
+        <div class="actions">
+          <button class="open" type="button">打开</button>
+          <button class="download" type="button">下载</button>
+        </div>
+      </li>
+    </template>
+
+    <script src="popup.js"></script>
+  </body>
+</html>
